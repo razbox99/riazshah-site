@@ -481,16 +481,16 @@
   }
   @media(max-width:620px){
     .scroll-cue{display:none}
-    .hero .poster{inset:64px 0 auto 0;height:calc(100vw / 1.76);background-size:cover;background-image:url('photos/hero-m.jpg');background-position:center;-webkit-mask-image:linear-gradient(#000 90%,transparent);mask-image:linear-gradient(#000 90%,transparent)}
+    .hero .poster{inset:64px 0 auto 0;height:calc(100vw / 1.95);background-size:cover;background-image:url('photos/hero-m.jpg');background-position:center;-webkit-mask-image:linear-gradient(#000 90%,transparent);mask-image:linear-gradient(#000 90%,transparent)}
     .hero{align-items:flex-start}
-    .hero .hero-inner{padding-top:calc(calc(100vw / 1.76) + 12px);padding-bottom:40px}
-    .hero .lead{margin-top:14px}
-    .hero .hero-cta{margin-top:22px}
-    .hero .hero-proof{margin-top:14px}
-    .hero .sub{font-size:32px;margin-top:14px}
+    .hero .hero-inner{padding-top:calc(calc(100vw / 1.95) + 6px);padding-bottom:40px}
+    .hero .lead{margin-top:10px}
+    .hero .hero-cta{margin-top:18px}
+    .hero .hero-proof{margin-top:12px}
+    .hero .sub{font-size:31px;margin-top:10px}
     .hero .eyebrow,.hero .lead-long{display:none}
     .hero .lead-short{display:inline}
-    .hero::after{background:linear-gradient(180deg,rgba(8,15,28,1) 0,rgba(8,15,28,0) 64px),linear-gradient(180deg,transparent 0,transparent calc(64px + calc(100vw / 1.76) * .88),rgba(8,15,28,.95) calc(64px + calc(100vw / 1.76)),rgba(8,15,28,1) 100%)}
+    .hero::after{background:linear-gradient(180deg,rgba(8,15,28,1) 0,rgba(8,15,28,0) 64px),linear-gradient(180deg,transparent 0,transparent calc(64px + calc(100vw / 1.95) * .88),rgba(8,15,28,.95) calc(64px + calc(100vw / 1.95)),rgba(8,15,28,1) 100%)}
     body{font-size:16px}
     .wrap{padding:0 20px}
     form{grid-template-columns:1fr}
@@ -932,15 +932,14 @@
   menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('open')));
 
   // word rotator
-  const words=['changing'];
-  let i=0;const rot=document.getElementById('rot');
-  if(words.length>1) setInterval(()=>{
-    i=(i+1)%words.length;
-    rot.textContent=words[i];
-    rot.classList.remove('glitch');
-    void rot.offsetWidth;
-    rot.classList.add('glitch');
-  },2600);
+  // plays once, then lands on "changing" and stays; skipped for reduced-motion users
+  const words=['accelerating','uncertain','disrupted','changing'];
+  const rot=document.getElementById('rot');
+  if(rot && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    let i=0; rot.textContent=words[0];
+    const step=()=>{ i++; if(i>=words.length) return; rot.textContent=words[i]; rot.classList.remove('glitch'); void rot.offsetWidth; rot.classList.add('glitch'); if(i<words.length-1) setTimeout(step,850); };
+    setTimeout(step,900);
+  }
 
   // city cycler (globe caption)
   const cities=['London','Dublin','Paris','Frankfurt','Miami','Athens','Nicosia','Jakarta','Singapore','Kuala Lumpur','Ho Chi Minh','Bangkok','Phuket','Hong Kong','Guangzhou','Istanbul','New York','Toronto','Quebec City','Birmingham','Dallas','Silicon Valley','Chicago','Vancouver','São Paulo','Buenos Aires','Mexico City','Lisbon','Barcelona','Malta','Helsinki','Munich','Vienna','Bucharest','Yerevan','Cape Town','Dubai','Abu Dhabi','Qatar','Kuwait','Shenzhen','Beijing','Shanghai','San Diego','Washington DC','Prague','Sydney','Zurich','Amsterdam','Copenhagen','Berlin'];
