@@ -90,6 +90,7 @@
   .phero{padding-top:clamp(150px,20vw,200px)}
   .phero h1{font-size:clamp(38px,5.6vw,64px);line-height:1.08}
   .phero .lead{margin-top:22px;max-width:64ch}
+.phero-cta{margin-top:30px;display:flex;gap:16px;flex-wrap:wrap}
   .phero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
   .phero-portrait{position:relative}
   .phero-portrait img{width:100%;height:auto;border-radius:3px;filter:grayscale(.15) contrast(1.02)}
@@ -173,6 +174,29 @@
   }
   @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 
+/* ===== Readability pass: mono caps only for short labels; longer text in the body font ===== */
+.fact .l,.who,.hero-proof,.section-head > p:not(.lead),.contact-mail,.form-note,.tag span,.statbox .l,.meta b{font-family:var(--body);text-transform:none;letter-spacing:0}
+.fact .l{font-size:15px;line-height:1.45;color:#C9D1DC;margin-top:6px}
+.who{font-size:14.5px;line-height:1.45}
+.who b{font-weight:600;color:var(--gold);text-transform:none;letter-spacing:0}
+.hero-proof{font-size:15px}
+.section-head > p:not(.lead){font-size:16px;line-height:1.55}
+.contact-mail{font-size:15.5px}
+.form-note{font-size:14px;line-height:1.5}
+.tag span{font-size:13px}
+.statbox .l{font-size:14px}
+.meta div{font-size:12.5px}
+.meta b{font-size:15px;line-height:1.45}
+.svc p,.k60-item p,.bio-card p{font-size:16px;line-height:1.6}
+.kv-row .kv-l,.field label,.bio-meta .tag,.foot-col h4,.globe-cap,.k60-more,figcaption,.byline,.sources h2,.more h2,.more-grid .t,.card a.back{font-size:12.5px}
+.kv-row .kv-v{font-size:16px;line-height:1.55}
+
+.tst-card .who,.tst-feature .who,.section-head p:not(.lead){font-family:var(--body);text-transform:none;letter-spacing:0}
+.tst-card .who,.tst-feature .who{font-size:14.5px;line-height:1.45}
+.tst-card .who b,.tst-feature .who b{font-size:15px;font-weight:600;color:var(--gold);text-transform:none;letter-spacing:0;font-family:var(--body)}
+.section-head p:not(.lead){font-size:16px;line-height:1.55}
+.section-head p:not(.lead) b{font-family:var(--body);letter-spacing:0}
+
   .art{padding-top:clamp(140px,18vw,190px)}
   .art .wrap{max-width:760px}
   .art h1{font-family:var(--display);font-weight:400;font-size:clamp(36px,5.4vw,58px);line-height:1.08;letter-spacing:-.01em;margin:14px 0 18px;text-wrap:balance}
@@ -182,6 +206,7 @@
   .statbox .n{font-family:var(--display);font-size:clamp(38px,5vw,52px);line-height:1;color:var(--paper)}
   .statbox .l{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:8px}
   .art .body p{font-size:18.5px;line-height:1.75;color:#D6DBE4;margin:0 0 22px}
+  .art .body h3{font-family:var(--display);font-weight:400;font-size:clamp(22px,2.6vw,27px);line-height:1.25;color:var(--paper);margin:36px 0 14px}
   .takeaway{margin:34px 0;padding-left:20px;border-left:2px solid var(--gold);font-family:var(--display);font-style:italic;font-size:clamp(20px,2.4vw,25px);line-height:1.45;color:var(--paper)}
   .sources{margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
   .sources h2,.more h2{font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
@@ -221,6 +246,22 @@
 .tst-card .who b,.tst-feature .who b{font-size:15px;font-weight:600;color:var(--gold);text-transform:none;letter-spacing:0;font-family:var(--body)}
 .section-head p:not(.lead){font-size:16px;line-height:1.55}
 .section-head p:not(.lead) b{font-family:var(--body);letter-spacing:0}
+
+/* keynote cards: question first, tap to reveal */
+.k60-flip{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.k60-flip:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.k60-flip .k60-q{font-family:var(--display);font-style:italic;font-size:21px;line-height:1.35;color:var(--paper);flex-grow:0;margin:2px 0 0}
+.k60-tap{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.k60-tap::after{content:"+";font-size:16px;line-height:1}
+.k60-ans{max-height:0;overflow:hidden;opacity:0;transition:max-height .45s ease,opacity .35s ease}
+.k60-flip.open .k60-ans{max-height:420px;opacity:1}
+.k60-flip.open .k60-tap{display:none}
+.k60-big{font-family:var(--display);font-size:34px;line-height:1.1;color:var(--gold);margin-top:16px}
+.k60-ans p{color:var(--muted);font-size:16px;line-height:1.55;margin-top:8px}
+.k60-ans .k60-more{display:inline-block;margin-top:14px;text-decoration:none;color:var(--paper);border-bottom:1px solid var(--gold);padding-bottom:2px}
+.k60-flip:hover{transform:none}
+.k60-grid{align-items:start}
+.k60 h2 .it{font-style:italic;color:var(--gold)}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Success is the enemy of change.", "description": "Google invented the technology behind ChatGPT, then lost all eight of its inventors. Why success makes it so hard to back the idea that threatens your own business.", "author": {"@type": "Person", "name": "Riaz Shah", "honorificSuffix": "OBE", "url": "https://riazshah.com"}, "publisher": {"@type": "Person", "name": "Riaz Shah"}, "datePublished": "2026-12-06", "image": "https://riazshah.com/share.jpg?v=2", "mainEntityOfPage": "https://riazshah.com/insights/success-is-the-enemy-of-change.html"}</script>
 </head>
@@ -248,9 +289,9 @@
     <h1>Success is the enemy of change.</h1>
     <div class="byline">By <a href="../index.html#about">Riaz Shah OBE</a> &middot; The numbers behind the keynote</div>
     <div class="statbox"><div class="n">8 of 8</div><div class="l">Google inventors of the technology behind ChatGPT who have since left</div></div>
-    <div class="body"><p>In 2017, eight researchers at Google published a paper called &ldquo;Attention Is All You Need.&rdquo; It introduced the transformer, the architecture behind ChatGPT and almost every AI model since. Google had invented the future.</p><p>Then it hesitated. Its search business was one of the most profitable machines ever built, and the new technology looked expensive and risky by comparison. As one of the authors put it, &ldquo;To answer something on Google.com, you need something that&rsquo;s very cheap and high-performing.&rdquo; By 2023, all eight authors had left Google. Most founded their own AI start-ups, and one joined OpenAI.</p><p>That is the success trap. Successful companies, and successful leaders, have 50 reasons not to change: the strategy that built the business, the metrics that reward the status quo, the careers tied to the old way of doing things. The work of leadership is to start adapting while you are still winning, because by the time the case for change is clear to everyone, the window has usually closed. That takes Bold, not comfort.</p></div>
+    <div class="body"><p>In 2017, eight researchers at Google published a paper called &ldquo;Attention Is All You Need.&rdquo; It introduced the transformer, the architecture behind ChatGPT, Gemini and almost every AI model since. Google had invented the future.</p><h3>Then it hesitated</h3><p>Google&rsquo;s search business was one of the most profitable machines ever built, and the new technology looked expensive and risky by comparison. As one of the authors put it, &ldquo;To answer something on Google.com, you need something that&rsquo;s very cheap and high-performing.&rdquo; One of the eight, Noam Shazeer, built a chatbot on the technology and pushed for Google to release it. Google said no. In 2021 he left to start his own company, Character.AI.</p><p>A year later, in November 2022, OpenAI released ChatGPT, built on the transformer that Google had invented. By 2023 all eight authors of the paper had left Google. Most founded their own AI start-ups, and one joined OpenAI.</p><h3>The price of saying no</h3><p>In 2024 Google paid around $2.7bn in a licensing deal with Character.AI, a deal widely reported as a way to bring Shazeer back. He returned to co-lead Gemini, Google&rsquo;s answer to ChatGPT. Then, in June 2026, he left again, this time for OpenAI. Google had invented the technology, said no to the person who wanted to use it, paid billions to get him back, and still lost him to the competitor it had helped create.</p><h3>It has happened before</h3><p>In 1975 a 24-year-old Kodak engineer called Steve Sasson built the world&rsquo;s first digital camera. Kodak&rsquo;s executives could not see why anyone would want to look at photographs on a screen, and film was where the money was. Kodak did not sell mass-market digital cameras until 2001. In January 2012, the company that invented digital photography filed for bankruptcy, listing $5.1bn of assets against $6.8bn of debt.</p><p>Clayton Christensen named this pattern in 1997 in The Innovator&rsquo;s Dilemma. Well-run companies listen to their best customers, invest where margins are highest and improve what already works. That is exactly what makes them miss the cheaper, rougher technology growing up underneath them, because at the start it serves customers they do not care about and makes money they do not need. By the time it is good enough for their core customers, someone else owns it.</p><p>Neither Google nor Kodak failed for lack of talent or technology. They had both. They hesitated because they were winning.</p><h3>The success trap</h3><p>That is the success trap. Successful companies, and successful leaders, have 50 reasons not to change: the strategy that built the business, the metrics that reward the status quo, the careers tied to the old way of doing things. The idea that threatens the core business always looks smaller, riskier and less profitable than the business it threatens, right up until it isn&rsquo;t.</p><p>Three things help. Give the threatening idea its own team, budget and scorecard, so it is not judged by the metrics of the business it might replace. Ask your best people what they would build if they left tomorrow, before they actually leave. And treat the people pushing the uncomfortable idea as an early warning system, not a nuisance.</p><p>The work of leadership is to start adapting while you are still winning, because by the time the case for change is clear to everyone, the window has usually closed. That takes Bold, not comfort.</p></div>
     <div class="takeaway">The more successful you are, the harder it is to back the idea that threatens your own business. Standing still is the safest-looking choice and the most dangerous one.</div>
-    <div class="sources"><h2>Sources</h2><ul><li>Ashish Vaswani and others, Attention Is All You Need (Google, 2017)</li><li><a href="https://www.bloomberg.com/opinion/features/2023-07-13/ex-google-scientists-kickstarted-the-generative-ai-era-of-chatgpt-midjourney">Bloomberg, Ex-Google scientists kickstarted the generative AI era (2023)</a></li><li>Wired, 8 Google Employees Invented Modern AI. Here&rsquo;s the Inside Story (2024)</li></ul></div>
+    <div class="sources"><h2>Sources</h2><ul><li>Ashish Vaswani and others, Attention Is All You Need (Google, 2017)</li><li><a href="https://www.bloomberg.com/opinion/features/2023-07-13/ex-google-scientists-kickstarted-the-generative-ai-era-of-chatgpt-midjourney">Bloomberg, Ex-Google scientists kickstarted the generative AI era (2023)</a></li><li>Wired, 8 Google Employees Invented Modern AI. Here&rsquo;s the Inside Story (2024)</li><li>The Wall Street Journal, reporting on Google&rsquo;s $2.7bn Character.AI deal (2024)</li><li><a href="https://news.bloomberglaw.com/capital-markets/star-google-researcher-jumps-to-openai-in-coup-for-startup">Bloomberg, Star Google researcher joins OpenAI (June 2026)</a></li><li>The New York Times, profile of Steven Sasson and Kodak&rsquo;s digital camera</li><li>Associated Press, Kodak files for Chapter 11 (January 2012)</li></ul></div>
     <div class="art-cta">
       <h2>Bring this to your team.</h2>
       <p>Riaz builds every keynote and workshop around the data and case studies your people will recognize, tailored to your industry and audience.</p>

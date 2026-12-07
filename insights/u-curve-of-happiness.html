@@ -90,6 +90,7 @@
   .phero{padding-top:clamp(150px,20vw,200px)}
   .phero h1{font-size:clamp(38px,5.6vw,64px);line-height:1.08}
   .phero .lead{margin-top:22px;max-width:64ch}
+.phero-cta{margin-top:30px;display:flex;gap:16px;flex-wrap:wrap}
   .phero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
   .phero-portrait{position:relative}
   .phero-portrait img{width:100%;height:auto;border-radius:3px;filter:grayscale(.15) contrast(1.02)}
@@ -173,6 +174,29 @@
   }
   @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 
+/* ===== Readability pass: mono caps only for short labels; longer text in the body font ===== */
+.fact .l,.who,.hero-proof,.section-head > p:not(.lead),.contact-mail,.form-note,.tag span,.statbox .l,.meta b{font-family:var(--body);text-transform:none;letter-spacing:0}
+.fact .l{font-size:15px;line-height:1.45;color:#C9D1DC;margin-top:6px}
+.who{font-size:14.5px;line-height:1.45}
+.who b{font-weight:600;color:var(--gold);text-transform:none;letter-spacing:0}
+.hero-proof{font-size:15px}
+.section-head > p:not(.lead){font-size:16px;line-height:1.55}
+.contact-mail{font-size:15.5px}
+.form-note{font-size:14px;line-height:1.5}
+.tag span{font-size:13px}
+.statbox .l{font-size:14px}
+.meta div{font-size:12.5px}
+.meta b{font-size:15px;line-height:1.45}
+.svc p,.k60-item p,.bio-card p{font-size:16px;line-height:1.6}
+.kv-row .kv-l,.field label,.bio-meta .tag,.foot-col h4,.globe-cap,.k60-more,figcaption,.byline,.sources h2,.more h2,.more-grid .t,.card a.back{font-size:12.5px}
+.kv-row .kv-v{font-size:16px;line-height:1.55}
+
+.tst-card .who,.tst-feature .who,.section-head p:not(.lead){font-family:var(--body);text-transform:none;letter-spacing:0}
+.tst-card .who,.tst-feature .who{font-size:14.5px;line-height:1.45}
+.tst-card .who b,.tst-feature .who b{font-size:15px;font-weight:600;color:var(--gold);text-transform:none;letter-spacing:0;font-family:var(--body)}
+.section-head p:not(.lead){font-size:16px;line-height:1.55}
+.section-head p:not(.lead) b{font-family:var(--body);letter-spacing:0}
+
   .art{padding-top:clamp(140px,18vw,190px)}
   .art .wrap{max-width:760px}
   .art h1{font-family:var(--display);font-weight:400;font-size:clamp(36px,5.4vw,58px);line-height:1.08;letter-spacing:-.01em;margin:14px 0 18px;text-wrap:balance}
@@ -182,6 +206,7 @@
   .statbox .n{font-family:var(--display);font-size:clamp(38px,5vw,52px);line-height:1;color:var(--paper)}
   .statbox .l{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:8px}
   .art .body p{font-size:18.5px;line-height:1.75;color:#D6DBE4;margin:0 0 22px}
+  .art .body h3{font-family:var(--display);font-weight:400;font-size:clamp(22px,2.6vw,27px);line-height:1.25;color:var(--paper);margin:36px 0 14px}
   .takeaway{margin:34px 0;padding-left:20px;border-left:2px solid var(--gold);font-family:var(--display);font-style:italic;font-size:clamp(20px,2.4vw,25px);line-height:1.45;color:var(--paper)}
   .sources{margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
   .sources h2,.more h2{font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
@@ -221,6 +246,22 @@
 .tst-card .who b,.tst-feature .who b{font-size:15px;font-weight:600;color:var(--gold);text-transform:none;letter-spacing:0;font-family:var(--body)}
 .section-head p:not(.lead){font-size:16px;line-height:1.55}
 .section-head p:not(.lead) b{font-family:var(--body);letter-spacing:0}
+
+/* keynote cards: question first, tap to reveal */
+.k60-flip{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.k60-flip:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.k60-flip .k60-q{font-family:var(--display);font-style:italic;font-size:21px;line-height:1.35;color:var(--paper);flex-grow:0;margin:2px 0 0}
+.k60-tap{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.k60-tap::after{content:"+";font-size:16px;line-height:1}
+.k60-ans{max-height:0;overflow:hidden;opacity:0;transition:max-height .45s ease,opacity .35s ease}
+.k60-flip.open .k60-ans{max-height:420px;opacity:1}
+.k60-flip.open .k60-tap{display:none}
+.k60-big{font-family:var(--display);font-size:34px;line-height:1.1;color:var(--gold);margin-top:16px}
+.k60-ans p{color:var(--muted);font-size:16px;line-height:1.55;margin-top:8px}
+.k60-ans .k60-more{display:inline-block;margin-top:14px;text-decoration:none;color:var(--paper);border-bottom:1px solid var(--gold);padding-bottom:2px}
+.k60-flip:hover{transform:none}
+.k60-grid{align-items:start}
+.k60 h2 .it{font-style:italic;color:var(--gold)}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "The U-curve of happiness is dead.", "description": "For 50 years happiness was U-shaped. Now 18 to 25 year olds are the unhappiest age group, and 40% of Gen Z feel stressed or anxious most of the time. What that means for leaders.", "author": {"@type": "Person", "name": "Riaz Shah", "honorificSuffix": "OBE", "url": "https://riazshah.com"}, "publisher": {"@type": "Person", "name": "Riaz Shah"}, "datePublished": "2026-12-06", "image": "https://riazshah.com/share.jpg?v=2", "mainEntityOfPage": "https://riazshah.com/insights/u-curve-of-happiness.html"}</script>
 </head>
