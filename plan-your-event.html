@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Plan Your Event | Riaz Shah OBE</title>
+<meta name="description" content="Everything an event team needs to bring Riaz Shah OBE to their stage: formats and logistics, ready-to-use bios, a stage introduction, and the inquiry form.">
+<meta property="og:title" content="Plan Your Event | Riaz Shah OBE">
+<meta property="og:description" content="Formats, logistics, bios and the inquiry form, all on one page.">
+<meta property="og:image" content="https://riazshah.com/share-plan.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://riazshah.com/plan-your-event.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A1322'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-weight='600' font-size='40' fill='%23C9A24B' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script defer data-domain="riazshah.com" src="https://plausible.io/js/script.js"></script>
+<style>
+  :root{
+    --bg:#0A1322;
+    --bg-soft:#0F1E36;
+    --panel:#10203a;
+    --paper:#F3F0E8;
+    --muted:#AFB9CB;
+    --gold:#C9A24B;
+    --gold-soft:#E6CD8C;
+    --line:rgba(243,240,232,.12);
+    --maxw:1180px;
+    --display:'Fraunces',Georgia,serif;
+    --body:'Inter',system-ui,sans-serif;
+    --mono:'JetBrains Mono',ui-monospace,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg);
+    color:var(--paper);
+    font-family:var(--body);
+    font-size:17px;
+    line-height:1.65;
+    text-wrap:pretty;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+  .eyebrow{
+    font-family:var(--mono);font-size:13px;font-weight:500;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--gold);display:inline-block;margin-bottom:22px;
+  }
+  h1,h2{font-family:var(--display);font-weight:400;letter-spacing:-.01em}
+  h2{font-size:clamp(30px,4.4vw,52px);line-height:1.08}
+  h3{font-family:var(--display);font-weight:500}
+  h1,h2,h3,.sub{text-wrap:balance}
+  .lead{color:var(--muted);font-size:clamp(17px,1.4vw,19px);max-width:60ch;text-wrap:pretty}
+  .hl{color:var(--gold-soft);font-style:italic;font-weight:500}
+
+  /* NAV */
+  header{position:fixed;top:0;left:0;right:0;z-index:60;transition:background .4s ease,border-color .4s ease,padding .4s ease;border-bottom:1px solid transparent;padding:22px 0}
+  header.solid{background:rgba(10,19,34,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:14px 0}
+  .nav{display:flex;align-items:center;justify-content:space-between}
+  .brand{font-family:var(--display);font-size:21px;letter-spacing:.09em;font-weight:500;white-space:nowrap}
+  .brand .post{font-family:var(--display);font-size:.72em;color:var(--gold);letter-spacing:.06em;margin-left:.45em;vertical-align:baseline;font-weight:500}
+  .menu{display:flex;gap:34px;align-items:center}
+  .menu a{font-size:14.5px;color:var(--muted);transition:color .25s;position:relative}
+  .menu a:hover{color:var(--paper)}
+  .menu a.current{color:var(--gold)}
+  .btn{
+    font-family:var(--mono);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--bg);background:var(--gold);padding:12px 22px;border-radius:2px;font-weight:500;
+    transition:transform .25s,background .25s;display:inline-block;border:none;cursor:pointer;
+  }
+  .btn:hover{background:var(--gold-soft);transform:translateY(-2px)}
+  .menu a.btn,.menu a.btn:hover{color:var(--bg)}
+  .btn-ghost{background:transparent;color:var(--paper);border:1px solid var(--line)}
+  .btn-ghost:hover{background:rgba(243,240,232,.06);border-color:var(--gold)}
+  .burger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:6px}
+  .burger span{width:24px;height:2px;background:var(--paper);transition:.3s}
+  .btn-mobile-cta{display:none}
+
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+  section{padding:clamp(70px,9vw,120px) 0;position:relative}
+  .section-head{max-width:700px;margin-bottom:52px}
+
+  /* PAGE HERO */
+  .phero{padding-top:clamp(150px,20vw,200px)}
+  .phero h1{font-size:clamp(38px,5.6vw,64px);line-height:1.08}
+  .phero .lead{margin-top:22px;max-width:64ch}
+.phero-cta{margin-top:30px;display:flex;gap:16px;flex-wrap:wrap}
+  .phero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+  .phero-portrait{position:relative}
+  .phero-portrait img{width:100%;height:auto;border-radius:3px;filter:grayscale(.15) contrast(1.02)}
+  .phero-portrait::before{content:"";position:absolute;inset:-14px -14px auto auto;width:50%;height:50%;
+    border-top:1px solid var(--gold);border-right:1px solid var(--gold);opacity:.5;z-index:-1}
+  @media(max-width:900px){.phero-grid{grid-template-columns:1fr}.phero-portrait{max-width:280px;margin-top:6px}}
+
+  /* QUICK FACTS */
+  .facts-panel{background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .kv-grid{border-top:1px solid var(--line);margin-top:6px}
+  .kv-row{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--line);align-items:baseline}
+  .kv-row .kv-l{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+  .kv-row .kv-v{color:var(--paper);font-size:15.5px;line-height:1.55}
+  @media(max-width:640px){.kv-row{grid-template-columns:1fr;gap:8px}}
+
+  /* BIOS */
+  .bio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:6px}
+  .bio-card{background:var(--bg-soft);border:1px solid var(--line);border-radius:3px;padding:28px 26px 26px;display:flex;flex-direction:column;transition:border-color .35s}
+  .bio-card:hover{border-color:var(--gold)}
+  .bio-meta{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:16px}
+  .bio-meta .tag{font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--gold);text-transform:uppercase;line-height:1.5}
+  .bio-meta .tag span{display:block;color:var(--muted);font-weight:400;margin-top:2px;letter-spacing:.02em;text-transform:none}
+  .copy-btn{flex:0 0 auto;font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--muted);background:transparent;border:1px solid var(--line);border-radius:2px;padding:7px 11px;cursor:pointer;transition:.25s}
+  .copy-btn:hover{border-color:var(--gold);color:var(--gold)}
+  .copy-btn.copied{border-color:var(--gold);color:var(--gold)}
+  .bio-card p{color:var(--paper);font-size:15px;line-height:1.6;flex-grow:1}
+  @media(max-width:900px){.bio-grid{grid-template-columns:1fr}}
+
+  /* STAGE INTRO */
+  .intro-card{margin-top:6px;background:var(--bg-soft);border:1px solid var(--line);border-radius:3px;
+    padding:44px 46px 38px;position:relative;overflow:hidden}
+  .intro-card::before{content:"\201C";position:absolute;top:-24px;left:22px;font-family:var(--display);
+    font-size:160px;line-height:1;color:var(--gold);opacity:.14;pointer-events:none}
+  .intro-card blockquote{position:relative;font-family:var(--display);font-style:italic;font-weight:400;
+    font-size:clamp(19px,2.2vw,24px);line-height:1.5;color:var(--paper);max-width:66ch;margin-bottom:20px}
+  .intro-card .foot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .intro-card .who{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+  /* ENQUIRE FORM */
+  .enquire{background:var(--bg-soft);border-top:1px solid var(--line)}
+  form{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:8px}
+  .field{display:flex;flex-direction:column;gap:8px}
+  .field.full{grid-column:1/-1}
+  label{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  input,textarea,select{
+    background:var(--bg);border:1px solid var(--line);color:var(--paper);
+    padding:14px 16px;font-family:var(--body);font-size:15px;border-radius:2px;transition:border-color .3s;
+  }
+  select{appearance:none;-webkit-appearance:none}
+  input:focus,textarea:focus,select:focus{outline:none;border-color:var(--gold)}
+  textarea{resize:vertical;min-height:120px}
+  form .btn{grid-column:1/-1;justify-self:start;margin-top:6px}
+  .hp{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+  .form-note{grid-column:1/-1;color:var(--muted);font-size:13px;font-family:var(--mono);letter-spacing:.02em}
+
+  /* FOOTER */
+  footer{border-top:1px solid var(--line);padding:64px 0 40px}
+  .foot-top{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;margin-bottom:44px}
+  .foot-brand .brand{font-size:26px}
+  .foot-brand p{color:var(--muted);font-size:14px;max-width:34ch;margin-top:14px}
+  .foot-links{display:flex;gap:60px;flex-wrap:wrap}
+  .foot-col h4{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+  .foot-col a{display:block;color:var(--muted);font-size:14px;padding:5px 0;transition:color .25s}
+  .foot-col a:hover{color:var(--paper)}
+  .foot-bot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:28px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+
+  @media(max-width:960px){
+    .menu{display:none}
+    .burger{display:flex}
+    .btn-mobile-cta{display:inline-block;margin-left:auto;margin-right:16px;padding:9px 16px;font-size:11.5px}
+    .menu.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;
+      background:rgba(10,19,34,.97);backdrop-filter:blur(14px);padding:26px 28px;gap:22px;border-bottom:1px solid var(--line)}
+    .menu.open a{font-size:16px;color:var(--paper)}
+    .menu.open a.btn{color:var(--bg)}
+  }
+  @media(max-width:620px){
+    body{font-size:16px}
+    .wrap{padding:0 20px}
+    form{grid-template-columns:1fr}
+  }
+  @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* ===== Readability pass: mono caps only for short labels; longer text in the body font ===== */
+.fact .l,.who,.hero-proof,.section-head > p:not(.lead),.contact-mail,.form-note,.tag span,.statbox .l,.meta b{font-family:var(--body);text-transform:none;letter-spacing:0}
+.fact .l{font-size:15px;line-height:1.45;color:#C9D1DC;margin-top:6px}
+.who{font-size:14.5px;line-height:1.45}
+.who b{font-weight:600;color:var(--gold);text-transform:none;letter-spacing:0}
+.hero-proof{font-size:15px}
+.section-head > p:not(.lead){font-size:16px;line-height:1.55}
+.contact-mail{font-size:15.5px}
+.form-note{font-size:14px;line-height:1.5}
+.tag span{font-size:13px}
+.statbox .l{font-size:14px}
+.meta div{font-size:12.5px}
+.meta b{font-size:15px;line-height:1.45}
+.svc p,.k60-item p,.bio-card p{font-size:16px;line-height:1.6}
+.kv-row .kv-l,.field label,.bio-meta .tag,.foot-col h4,.globe-cap,.k60-more,figcaption,.byline,.sources h2,.more h2,.more-grid .t,.card a.back{font-size:12.5px}
+.kv-row .kv-v{font-size:16px;line-height:1.55}
+
+.tst-card .who,.tst-feature .who,.section-head p:not(.lead){font-family:var(--body);text-transform:none;letter-spacing:0}
+.tst-card .who,.tst-feature .who{font-size:14.5px;line-height:1.45}
+.tst-card .who b,.tst-feature .who b{font-size:15px;font-weight:600;color:var(--gold);text-transform:none;letter-spacing:0;font-family:var(--body)}
+.section-head p:not(.lead){font-size:16px;line-height:1.55}
+.section-head p:not(.lead) b{font-family:var(--body);letter-spacing:0}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap nav">
+    <a class="brand" href="index.html#top">RIAZ&nbsp;SHAH<span class="post">OBE</span></a>
+    <nav class="menu" id="menu">
+      <a href="index.html#about">About</a>
+      <a href="index.html#clients">Clients</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#keynote">Keynote</a>
+            <a href="#enquire" class="btn">Book Riaz</a>
+    </nav>
+    <a href="#enquire" class="btn btn-mobile-cta">Book</a>
+    <div class="burger" id="burger" aria-label="Menu" role="button" tabindex="0">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</header>
+
+<!-- ===== PAGE HERO ===== -->
+<section class="phero">
+  <div class="wrap phero-grid">
+    <div class="reveal in">
+      <span class="eyebrow">Plan your event</span>
+      <h1>Tell us about your audience.</h1>
+      <p class="lead">Who's in the room, what they need to leave thinking, and when. Riaz builds every session for the audience in front of him, so the more you share below, the sharper the brief. Everything else your team needs to plan around him, formats, logistics, bios and a stage introduction, is on this page too.</p>
+      <div class="phero-cta"><a href="#enquire" class="btn">Check availability</a><a href="speaker-pack.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Download the speaker pack</a></div>
+    </div>
+    <div class="phero-portrait reveal in">
+      <img src="photos/plan-stage.jpg" alt="Riaz Shah OBE greeting the audience on stage at IQ Digital Summit" width="900" height="705">
+    </div>
+  </div>
+</section>
+
+<!-- ===== QUICK FACTS ===== -->
+<section class="facts-panel" id="logistics">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Formats &amp; logistics</span>
+      <h2>The practical details, upfront.</h2>
+    </div>
+    <div class="kv-grid reveal">
+      <div class="kv-row"><div class="kv-l">Signature keynote</div><div class="kv-v"><i>The World Is Changing. How about you?</i> Tailored to your theme and audience; recent sessions ran as <i>Leading Through Disruption</i> (BCR) and <i>Change at Warp Speed</i> (IQ Digital Summit).</div></div>
+            <div class="kv-row"><div class="kv-l">Formats</div><div class="kv-v">Keynote (45 to 90 minutes), workshop (half a day), boardroom retreat (half-day to 2 days), one-to-one coaching (custom program). Live, virtual or hybrid.</div></div>
+      <div class="kv-row"><div class="kv-l">Based</div><div class="kv-v">United Kingdom &middot; travels worldwide, 50+ cities on stage, recent stops include New York, Hong Kong and Cape Town.</div></div>
+      <div class="kv-row"><div class="kv-l">Languages</div><div class="kv-v">English</div></div>
+      <div class="kv-row"><div class="kv-l">Themes</div><div class="kv-v">Global trends, innovation and creativity, leadership in a changing world, the future of work, growth mindset and generational change.</div></div>
+      <div class="kv-row"><div class="kv-l">Affiliations</div><div class="kv-v">Professor of Practice, Leadership &amp; Innovation, Hult International Business School &middot; former Senior Partner, EY</div></div>
+      <div class="kv-row"><div class="kv-l">Credentials</div><div class="kv-v">OBE &middot; FCA &middot; FRSA &middot; Harvard Business School alumnus and former Global Alumni Board member &middot; Singularity University alumnus</div></div>
+      <div class="kv-row"><div class="kv-l">Speaker pack</div><div class="kv-v"><a href="speaker-pack.pdf" target="_blank" rel="noopener noreferrer" style="color:var(--gold);border-bottom:1px solid var(--gold)">Download the full PDF</a>, headshot, bios, formats and session lengths in one file.</div></div>
+      <div class="kv-row"><div class="kv-l">Social</div><div class="kv-v"><a href="https://www.linkedin.com/in/riazshahuk/" target="_blank" rel="noopener noreferrer" style="color:var(--gold);border-bottom:1px solid var(--gold)">linkedin.com/in/riazshahuk</a></div></div>
+      <div class="kv-row"><div class="kv-l">Inquiries</div><div class="kv-v"><a href="#enquire" style="color:var(--gold);border-bottom:1px solid var(--gold)">Use the form below</a> or email <a href="mailto:contact@riazshah.com" style="color:var(--gold);border-bottom:1px solid var(--gold)">contact@riazshah.com</a></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BIOS ===== -->
+<section id="bios">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Speaker pack</span>
+      <h2>Bios and stage introduction, ready to paste.</h2>
+    </div>
+    <div class="bio-grid reveal">
+      <div class="bio-card">
+        <div class="bio-meta">
+          <div class="tag">Stage introduction<span>Spoken &middot; &asymp; 90 words</span></div>
+          <button class="copy-btn" data-copy="stage-intro-text">Copy</button>
+        </div>
+        <p id="stage-intro-text">Our next speaker spent 27 years at the top of the consulting world, as a Senior Partner at EY, and now teaches leadership and innovation as Professor of Practice at Hult International Business School.<br><br>He advises the President of Indonesia and his cabinet on national transformation, founded a free school in London rated Outstanding by Ofsted, and donates all his net speaking fees to charity.<br><br>He's here to make the case that in a world that won't stop changing, the leaders who thrive are Curious, Bold and Human. Please welcome Riaz Shah OBE.</p>
+      </div>
+      <div class="bio-card">
+        <div class="bio-meta">
+          <div class="tag">Short bio<span>&asymp; 110 words &middot; programs, websites, social</span></div>
+          <button class="copy-btn" data-copy="bio-short">Copy</button>
+        </div>
+        <p id="bio-short">Riaz Shah OBE is a keynote speaker and advisor on global trends, innovation and leadership. For over 40 years he has sat where strategy meets reality, first as a Senior Partner at EY for 27 years, now as an independent consultant and Professor of Practice at Hult International Business School. Riaz turns megatrends, demographic shifts and digital disruption into a practical framework leaders can act on: Curious, Bold and Human. His approach is data-driven storytelling, complex research made vivid through analogy and real case studies. Beyond the stage, he advises the President of Indonesia and his cabinet on national transformation, and donates all net speaking fees to charity.</p>
+      </div>
+      <div class="bio-card">
+        <div class="bio-meta">
+          <div class="tag">Long bio<span>&asymp; 220 words &middot; brochures, press, introductions</span></div>
+          <button class="copy-btn" data-copy="bio-long">Copy</button>
+        </div>
+        <p id="bio-long">Riaz Shah OBE is a keynote speaker, advisor and educator who has spent more than 40 years where strategy meets reality. He was a Senior Partner at EY for 27 years, and today serves as Professor of Practice for Leadership and Innovation at Hult International Business School alongside his work as an independent consultant and speaker.<br><br>Riaz's work follows one thread: the forces reshaping the world, Demographics, Attitudes and Technology, and what they demand of the leaders responding to them. He calls that response Curious, Bold and Human, a framework built from data-driven storytelling that turns rigorous research into ideas audiences remember, delivered with enough wit to keep a room engaged. Across his sessions, the word delegates reach for most is "eye-opening."<br><br>Beyond the stage, Riaz advises the President of Indonesia and his cabinet on national transformation. He founded One Degree Academy, a free school in London rated Outstanding by Ofsted twice and shortlisted in the top 10 of the World's Best School Prize for Overcoming Adversity, and now chairs AIM Academies Trust: 4 schools, 4,000 students. He donates all net speaking fees to charity. He was awarded an OBE by King Charles III for his services to education.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ENQUIRE ===== -->
+<section class="enquire" id="enquire">
+  <div class="wrap" style="max-width:820px">
+    <div class="section-head reveal">
+      <span class="eyebrow">Get in touch</span>
+      <h2>Send us the brief.</h2>
+      <p class="lead" style="margin-top:18px">Fill in what you know. Riaz's team will follow up to talk through the rest.</p>
+    </div>
+    <form class="reveal" name="enquiry" method="POST" data-netlify="true" netlify-honeypot="company_website" action="/thank-you.html">
+      <input type="hidden" name="form-name" value="enquiry">
+      <div class="field">
+        <label for="f-name">Your name</label>
+        <input id="f-name" name="name" type="text" required>
+      </div>
+      <div class="field">
+        <label for="f-org">Organization</label>
+        <input id="f-org" name="organization" type="text" required>
+      </div>
+      <div class="field">
+        <label for="f-email">Email</label>
+        <input id="f-email" name="email" type="email" required>
+      </div>
+      <div class="field">
+        <label for="f-date">Event date (if known)</label>
+        <input id="f-date" name="event_date" type="text" placeholder="e.g. 14 March 2027">
+      </div>
+      <div class="field full">
+        <label for="f-brief">Notes <span style="text-transform:none;letter-spacing:normal;color:var(--muted)">(optional)</span></label>
+        <textarea id="f-brief" name="brief" placeholder="What you're planning, who's in the room, anything that helps us shape the session."></textarea>
+      </div>
+      <div class="field hp" aria-hidden="true">
+        <label for="f-hp">Leave this field blank</label>
+        <input id="f-hp" name="company_website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+      <button class="btn" type="submit">Send inquiry &rarr;</button>
+      <div class="form-note">Your details are used only to reply to this inquiry.</div>
+    </form>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="brand" href="index.html#top">RIAZ&nbsp;SHAH<span class="post">OBE</span></a>
+        <p>Keynote speaker and advisor on global trends, innovation and leadership.</p>
+      </div>
+      <div class="foot-links">
+        <div class="foot-col">
+          <h4>Explore</h4>
+          <a href="index.html#about">About</a>
+          <a href="index.html#clients">Clients</a>
+          <a href="index.html#watch">Watch Riaz</a>
+          <a href="index.html#keynote">Keynote</a>
+        </div>
+        <div class="foot-col">
+          <h4>Connect</h4>
+          <a href="#enquire">Book Riaz</a>
+          <a href="mailto:contact@riazshah.com" target="_blank" rel="noopener noreferrer">Email</a>
+          <a href="https://www.linkedin.com/in/riazshahuk/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>&copy; <span class="yr">2026</span> Riaz Shah OBE. All rights reserved.</span><script>document.querySelectorAll(".yr").forEach(function(e){e.textContent=new Date().getFullYear()})</script>
+      <span>The world is changing. How about you?</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // sticky nav
+  const hdr=document.getElementById('hdr');
+  const onScroll=()=>hdr.classList.toggle('solid',window.scrollY>40);
+  onScroll();window.addEventListener('scroll',onScroll,{passive:true});
+
+  // mobile menu
+  const burger=document.getElementById('burger'),menu=document.getElementById('menu');
+  const toggle=()=>menu.classList.toggle('open');
+  burger.addEventListener('click',toggle);
+  burger.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle();}});
+  menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('open')));
+
+  // scroll reveal
+  const io=new IntersectionObserver((es)=>{
+    es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // copy-to-clipboard for bios and stage intro
+  document.querySelectorAll('.copy-btn').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const src=document.getElementById(btn.dataset.copy);
+      if(!src)return;
+      const text=src.innerText;
+      navigator.clipboard.writeText(text).then(()=>{
+        const original=btn.textContent;
+        btn.textContent='Copied';
+        btn.classList.add('copied');
+        setTimeout(()=>{btn.textContent=original;btn.classList.remove('copied');},1800);
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
