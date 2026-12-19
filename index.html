@@ -670,6 +670,21 @@
   .logo-strip{padding:22px 0}
   .ls-row{gap:18px 14px}
 }
+
+/* hero v2.1: match mock-up; bigger navy logos spread wide, brighter larger intro, bigger headline */
+.logo-strip{padding:40px 0}
+.logo-strip .ls-row{max-width:1340px}
+.ls img{height:calc(var(--h) * 1.38px);opacity:1;filter:brightness(0) saturate(100%) invert(9%) sepia(40%) saturate(2600%) hue-rotate(218deg) brightness(92%) contrast(98%)}
+@media (min-width:901px) and (orientation:landscape){
+  .hero h1{font-size:clamp(46px,5.3vw,80px)}
+  .hero p.lead{font-size:clamp(20px,1.6vw,24px);line-height:1.5;color:#F3F0E8;max-width:31em}
+  .hero-proof{color:#DCE2EC}
+  .hero .poster{width:min(41vw,800px);background-position:66% 18%}
+}
+@media(max-width:900px),(orientation:portrait){
+  .ls img{height:calc(var(--h) * .9px)}
+  .logo-strip{padding:22px 0}
+}
 </style>
 </head>
 <body>
