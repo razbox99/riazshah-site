@@ -708,6 +708,20 @@
 }
 .tst-swipe{display:none}
 @media(max-width:700px){.tst-swipe{display:block}}
+
+/* laptop: opening section leaves room so the client strip always shows on the first screen */
+@media (min-width:901px) and (orientation:landscape){
+  .hero{min-height:max(540px,calc(100svh - 122px));padding-top:0;padding-bottom:0}
+  .hero-inner{padding-top:96px;padding-bottom:32px}
+  .logo-strip{padding:28px 0}
+  .ls img{height:calc(var(--h) * 1.25px)}
+}
+
+/* keynote cards: equal heights per row, reveal link pinned to the bottom so they line up */
+.k60-grid{align-items:stretch}
+.k60-flip{display:flex;flex-direction:column}
+.k60-flip .k60-tap{margin-top:auto;padding-top:18px}
+.k60-flip.open .k60-ans{margin-top:0}
 </style>
 </head>
 <body>
@@ -892,7 +906,7 @@
       <p class="lead" style="margin-top:24px">For over 40 years Riaz has sat where strategy meets reality, first as a Senior Partner at EY, now as an independent consultant and Professor of Practice at Hult International Business School. He turns megatrends, demographic shifts and digital disruption into something a leadership team can actually use on Monday morning.</p>
       <p class="lead" style="margin-top:18px">His approach is data-driven storytelling: complex research made vivid through analogy and real case studies, so that difficult ideas land and stick. It’s rigorous first, with enough wit and energy along the way to keep a room engaged.</p>
       <p class="lead" style="margin-top:18px">He also advises the President of Indonesia and his cabinet on national transformation, and founded One Degree Academy, an Outstanding free school in London.</p>
-      <p class="about-rated">The one word delegates reach for most? <b>Eye-opening.</b></p>
+      <p class="about-rated">The one word delegates reach for most? <b>Inspiring.</b></p>
       <div style="margin:26px 0 0"><button class="btn btn-ghost" data-bio>More about Riaz</button></div>
       <div class="facts">
         
@@ -1167,7 +1181,7 @@
     body:[
       'Riaz Shah OBE is a keynote speaker, consultant and educator on global trends, innovation and leadership. For more than 40 years he has worked where strategy meets people, including 26 years as a Senior Partner at EY.',
       'Today he is Professor of Practice for Leadership and Innovation at Hult International Business School, alongside his work as an independent consultant and speaker. He was awarded an OBE by King Charles III for his services to education. He is a Fellow of the Institute of Chartered Accountants (FCA) and of the Royal Society of Arts (FRSA), an alumnus of Harvard Business School, where he served on the Global Alumni Board, and an alumnus of Singularity University.',
-      'His thinking centres on a simple idea: the world is changing, and the leaders who thrive are more Curious, Bold and Human. He is known for data-driven storytelling, turning rigorous research into vivid, memorable ideas through analogy and real case studies, with enough wit to keep a room engaged. Across his sessions, the word delegates reach for most is "eye-opening."',
+      'His thinking centres on a simple idea: the world is changing, and the leaders who thrive are more Curious, Bold and Human. He is known for data-driven storytelling, turning rigorous research into vivid, memorable ideas through analogy and real case studies, with enough wit to keep a room engaged. Across his sessions, the word delegates reach for most is "inspiring."',
       'Riaz has spoken at conferences and leadership programmes around the world, and runs boardroom strategy retreats and one-to-one coaching for senior leaders, with clients including Aramco, Siemens, Infosys, Citadel and the Government of Indonesia. He is currently writing a book on global trends and the future of leadership.'
     ]};
 
