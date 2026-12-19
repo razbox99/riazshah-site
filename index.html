@@ -652,6 +652,16 @@
   70%{clip-path:inset(36% 0 40% 0);transform:translate(-2px,0);opacity:.5}
   84%,100%{clip-path:inset(100% 0 0 0);opacity:0}}
 @media (prefers-reduced-motion: reduce){.hero h1 .rot.glitch,.hero h1 .rot.glitch::before,.hero h1 .rot.glitch::after{animation:none}.hero h1 .rot.glitch::before,.hero h1 .rot.glitch::after{display:none}}
+
+/* ===== Beyond the stage (Dec 2026) ===== */
+.beyond{background:var(--bg-soft);padding:clamp(64px,8vw,110px) 0}
+.beyond-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(36px,5vw,72px);align-items:center}
+.beyond-photo{margin:0}
+.beyond-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:3px}
+.beyond-text .lead{margin-top:20px}
+.beyond-fees{margin-top:22px;padding-left:16px;border-left:2px solid var(--gold);color:var(--paper);font-size:17px;line-height:1.55}
+.beyond-link{display:inline-block;margin-top:28px}
+@media(max-width:900px){.beyond-grid{grid-template-columns:1fr;gap:30px}}
 </style>
 </head>
 <body>
@@ -835,8 +845,7 @@
       <h2>Your guide to a changing, uncertain world.</h2>
       <p class="lead" style="margin-top:24px">For over 40 years Riaz has sat where strategy meets reality, first as a Senior Partner at EY, now as an independent consultant and Professor of Practice at Hult International Business School. He turns megatrends, demographic shifts and digital disruption into something a leadership team can actually use on Monday morning.</p>
       <p class="lead" style="margin-top:18px">His approach is data-driven storytelling: complex research made vivid through analogy and real case studies, so that difficult ideas land and stick. It’s rigorous first, with enough wit and energy along the way to keep a room engaged.</p>
-      <p class="lead" style="margin-top:18px">Beyond the stage, Riaz advises the President of Indonesia and his cabinet on national transformation. He founded One Degree Academy, a free school in London rated Outstanding by Ofsted twice and shortlisted in the top 10 of the World's Best School Prize for Overcoming Adversity, and now chairs AIM Academies Trust: 4 schools, 4,000 students. He donates all net speaking fees to charity.</p>
-      <figure class="about-school about-school-m"><img src="photos/oda-pupils.jpg" alt="Pupils laughing at One Degree Academy, London" loading="lazy" width="1175" height="783"><figcaption>One Degree Academy, London</figcaption></figure>
+      <p class="lead" style="margin-top:18px">He also advises the President of Indonesia and his cabinet on national transformation, and founded One Degree Academy, an Outstanding free school in London.</p>
       <p class="about-rated">The one word delegates reach for most? <b>Eye-opening.</b></p>
       <div style="margin:26px 0 0"><button class="btn btn-ghost" data-bio>More about Riaz</button></div>
       <div class="facts">
@@ -851,7 +860,6 @@
     </div>
     <div class="about-portrait reveal">
       <picture><source media="(max-width:960px)" srcset="photos/about-stage-m.jpg"><img class="about-main" src="photos/about-stage.jpg" alt="Riaz Shah OBE speaking on stage at IQ Digital Summit Bucharest" loading="lazy" width="640" height="1066"></picture>
-      <figure class="about-school"><img src="photos/oda-pupils.jpg" alt="Pupils laughing at One Degree Academy, London" loading="lazy" width="1175" height="783"><figcaption>One Degree Academy, London</figcaption></figure>
     </div>
   </div>
 </section>
@@ -921,6 +929,21 @@
     </div>
   </div>
 </section>
+
+<!-- ===== BEYOND THE STAGE ===== -->
+<section id="beyond" class="beyond">
+  <div class="wrap beyond-grid reveal">
+    <figure class="beyond-photo"><img src="photos/oda-pupils.jpg" alt="Pupils laughing at One Degree Academy, Enfield" loading="lazy" width="1536" height="1024"></figure>
+    <div class="beyond-text">
+      <span class="eyebrow">One Degree Academy</span>
+      <h2>Beyond the stage.</h2>
+      <p class="lead">Riaz founded One Degree Academy in Enfield to give children opportunities they might otherwise never have had. It&rsquo;s been rated Outstanding by Ofsted twice and was named a World&rsquo;s Best School finalist in 2025. Through AIM Academies Trust, his schools now serve 4,000 pupils across 4 schools.</p>
+      <p class="beyond-fees">All net speaking fees go to UK registered charities, including One Degree Academy.</p>
+      <a class="hero-link beyond-link" href="https://www.onedegreeacademy.org" target="_blank" rel="noopener">Visit One Degree Academy &rarr;</a>
+    </div>
+  </div>
+</section>
+
 
 <!-- ===== FAQ ===== -->
 
