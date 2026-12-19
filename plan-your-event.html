@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Plan Your Event | Riaz Shah OBE</title>
-<meta name="description" content="Everything an event team needs to bring Riaz Shah OBE to their stage: formats and logistics, ready-to-use bios, a stage introduction, and the inquiry form.">
+<meta name="description" content="Everything an event team needs to bring Riaz Shah OBE to their stage: formats and logistics, ready-to-use bios, a stage introduction, and the enquiry form.">
 <meta property="og:title" content="Plan Your Event | Riaz Shah OBE">
-<meta property="og:description" content="Planning an event with Riaz Shah OBE? Formats, session lengths, logistics, ready-to-paste bios, the speaker pack and the inquiry form, all on one page.">
+<meta property="og:description" content="Planning an event with Riaz Shah OBE? Formats, session lengths, logistics, ready-to-paste bios, the speaker pack and the enquiry form, all on one page.">
 <meta property="og:image" content="https://riazshah.com/share-plan.jpg">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://riazshah.com/plan-your-event.html">
@@ -14,7 +14,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A1322'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-weight='600' font-size='40' fill='%23C9A24B' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script defer data-domain="riazshah.com" src="https://plausible.io/js/script.js"></script>
 <style>
   :root{
@@ -29,7 +29,7 @@
     --maxw:1180px;
     --display:'Fraunces',Georgia,serif;
     --body:'Inter',system-ui,sans-serif;
-    --mono:'JetBrains Mono',ui-monospace,monospace;
+    --mono:'Inter',system-ui,sans-serif;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
@@ -195,6 +195,32 @@
 .tst-card .who b,.tst-feature .who b{font-size:15px;font-weight:600;color:var(--gold);text-transform:none;letter-spacing:0;font-family:var(--body)}
 .section-head p:not(.lead){font-size:16px;line-height:1.55}
 .section-head p:not(.lead) b{font-family:var(--body);letter-spacing:0}
+
+/* ===== Typography refresh (Dec 2026): one sans for labels, italics only for gold accents, gold only for emphasis and actions ===== */
+:root{--mono:'Inter',system-ui,sans-serif}
+.eyebrow{font-family:var(--body);font-size:12.5px;font-weight:600;letter-spacing:.18em;color:var(--muted)}
+.btn,button.btn{font-family:var(--body);font-size:13.5px;font-weight:600;letter-spacing:.07em}
+.k60-tap,.watch-cta,.ins-read,.k60-more,.back,.copy-btn{font-family:var(--body);font-weight:600;letter-spacing:.1em}
+.k60-label,.foot-col h4,figcaption,.about-school figcaption,.photo-row figcaption,.ins-tag,.kv-row .kv-l,.bio-meta .tag,.sources h2,.more h2,.more .t,.byline,label,.globe-cap,.scroll-cue,.modal-card .idx,.outcome .num,.cbh-row .idx,.statbox .l{font-family:var(--body);font-weight:600;letter-spacing:.14em}
+.k60-label{font-size:12.5px;letter-spacing:.18em}
+.k60-label,.foot-col h4,.about-school figcaption,.photo-row figcaption,.ins-tag,.kv-row .kv-l,.bio-meta .tag,.sources h2,.more h2,.more .t,.svc h3 span,.modal-card .idx{color:var(--muted)}
+.svc h3 span{font-family:var(--body);font-weight:600;font-size:13px}
+.svc .meta,.form-note,.intro-card .who{font-family:var(--body);letter-spacing:0}
+.hero .sub,.about-rated,.cbh-row .sub,.k60-flip .k60-q,.intro-card blockquote{font-style:normal}
+.about-rated b{font-style:italic}
+.tst-feature blockquote{font-style:normal;font-size:clamp(21px,2.4vw,28px);line-height:1.42}
+.tst-card blockquote{font-style:normal;font-family:var(--body);font-size:16.5px;line-height:1.6;color:#DDE2EA}
+.who b,.tst-card .who b,.tst-feature .who b{color:var(--paper)}
+.negation .nots span.no{display:inline}
+.negation .nots{line-height:1.3}
+.svc .meta{flex-direction:column;gap:14px}
+.logo-wall .lw-break{flex-basis:100%}
+@media(max-width:620px){.logo-wall .lw-break{display:none}}
+@media(max-width:700px){
+  .photo-row:not(.two){display:grid;grid-template-columns:repeat(3,1fr);gap:8px;overflow:visible;padding-bottom:0}
+  .photo-row:not(.two) img{aspect-ratio:3/4}
+  .photo-row:not(.two) figcaption{display:none}
+}
 </style>
 </head>
 <body>
@@ -240,7 +266,7 @@
     </div>
     <div class="kv-grid reveal">
       <div class="kv-row"><div class="kv-l">Signature keynote</div><div class="kv-v"><i>The World Is Changing. How about you?</i> Tailored to your theme and audience; recent sessions ran as <i>Leading Through Disruption</i> (BCR) and <i>Change at Warp Speed</i> (IQ Digital Summit).</div></div>
-            <div class="kv-row"><div class="kv-l">Formats</div><div class="kv-v">Keynote (45 to 90 minutes), workshop (half a day), boardroom retreat (half-day to 2 days), one-to-one coaching (custom program). Live, virtual or hybrid.</div></div>
+            <div class="kv-row"><div class="kv-l">Formats</div><div class="kv-v">Keynote (45 to 90 minutes), workshop (half a day), boardroom retreat (half-day to 2 days), one-to-one coaching (custom programme). Live, virtual or hybrid.</div></div>
       <div class="kv-row"><div class="kv-l">Based</div><div class="kv-v">United Kingdom &middot; travels worldwide, 50+ cities on stage, recent stops include New York, Hong Kong and Cape Town.</div></div>
       <div class="kv-row"><div class="kv-l">Languages</div><div class="kv-v">English</div></div>
       <div class="kv-row"><div class="kv-l">Themes</div><div class="kv-v">Global trends, innovation and creativity, leadership in a changing world, the future of work, growth mindset and generational change.</div></div>
@@ -248,7 +274,7 @@
       <div class="kv-row"><div class="kv-l">Credentials</div><div class="kv-v">OBE &middot; FCA &middot; FRSA &middot; Harvard Business School alumnus and former Global Alumni Board member &middot; Singularity University alumnus</div></div>
       <div class="kv-row"><div class="kv-l">Speaker pack</div><div class="kv-v"><a href="speaker-pack.pdf" target="_blank" rel="noopener noreferrer" style="color:var(--gold);border-bottom:1px solid var(--gold)">Download the full PDF</a>, headshot, bios, formats and session lengths in one file.</div></div>
       <div class="kv-row"><div class="kv-l">Social</div><div class="kv-v"><a href="https://www.linkedin.com/in/riazshahuk/" target="_blank" rel="noopener noreferrer" style="color:var(--gold);border-bottom:1px solid var(--gold)">linkedin.com/in/riazshahuk</a></div></div>
-      <div class="kv-row"><div class="kv-l">Inquiries</div><div class="kv-v"><a href="#enquire" style="color:var(--gold);border-bottom:1px solid var(--gold)">Use the form below</a> or email <a href="mailto:contact@riazshah.com" style="color:var(--gold);border-bottom:1px solid var(--gold)">contact@riazshah.com</a></div></div>
+      <div class="kv-row"><div class="kv-l">Enquiries</div><div class="kv-v"><a href="#enquire" style="color:var(--gold);border-bottom:1px solid var(--gold)">Use the form below</a> or email <a href="mailto:contact@riazshah.com" style="color:var(--gold);border-bottom:1px solid var(--gold)">contact@riazshah.com</a></div></div>
     </div>
   </div>
 </section>
@@ -266,21 +292,21 @@
           <div class="tag">Stage introduction<span>Spoken &middot; &asymp; 90 words</span></div>
           <button class="copy-btn" data-copy="stage-intro-text">Copy</button>
         </div>
-        <p id="stage-intro-text">Our next speaker spent 27 years at the top of the consulting world, as a Senior Partner at EY, and now teaches leadership and innovation as Professor of Practice at Hult International Business School.<br><br>He advises the President of Indonesia and his cabinet on national transformation, founded a free school in London rated Outstanding by Ofsted, and donates all his net speaking fees to charity.<br><br>He's here to make the case that in a world that won't stop changing, the leaders who thrive are Curious, Bold and Human. Please welcome Riaz Shah OBE.</p>
+        <p id="stage-intro-text">Our next speaker spent 26 years at the top of the consulting world, as a Senior Partner at EY, and now teaches leadership and innovation as Professor of Practice at Hult International Business School.<br><br>He advises the President of Indonesia and his cabinet on national transformation, founded a free school in London rated Outstanding by Ofsted, and donates all his net speaking fees to charity.<br><br>He's here to make the case that in a world that won't stop changing, the leaders who thrive are Curious, Bold and Human. Please welcome Riaz Shah OBE.</p>
       </div>
       <div class="bio-card">
         <div class="bio-meta">
-          <div class="tag">Short bio<span>&asymp; 110 words &middot; programs, websites, social</span></div>
+          <div class="tag">Short bio<span>&asymp; 110 words &middot; programmes, websites, social</span></div>
           <button class="copy-btn" data-copy="bio-short">Copy</button>
         </div>
-        <p id="bio-short">Riaz Shah OBE is a keynote speaker and advisor on global trends, innovation and leadership. For over 40 years he has sat where strategy meets reality, first as a Senior Partner at EY for 27 years, now as an independent consultant and Professor of Practice at Hult International Business School. Riaz turns megatrends, demographic shifts and digital disruption into a practical framework leaders can act on: Curious, Bold and Human. His approach is data-driven storytelling, complex research made vivid through analogy and real case studies. Beyond the stage, he advises the President of Indonesia and his cabinet on national transformation, and donates all net speaking fees to charity.</p>
+        <p id="bio-short">Riaz Shah OBE is a keynote speaker and adviser on global trends, innovation and leadership. For over 40 years he has sat where strategy meets reality, first as a Senior Partner at EY for 26 years, now as an independent consultant and Professor of Practice at Hult International Business School. Riaz turns megatrends, demographic shifts and digital disruption into a practical framework leaders can act on: Curious, Bold and Human. His approach is data-driven storytelling, complex research made vivid through analogy and real case studies. Beyond the stage, he advises the President of Indonesia and his cabinet on national transformation, and donates all net speaking fees to charity.</p>
       </div>
       <div class="bio-card">
         <div class="bio-meta">
           <div class="tag">Long bio<span>&asymp; 220 words &middot; brochures, press, introductions</span></div>
           <button class="copy-btn" data-copy="bio-long">Copy</button>
         </div>
-        <p id="bio-long">Riaz Shah OBE is a keynote speaker, advisor and educator who has spent more than 40 years where strategy meets reality. He was a Senior Partner at EY for 27 years, and today serves as Professor of Practice for Leadership and Innovation at Hult International Business School alongside his work as an independent consultant and speaker.<br><br>Riaz's work follows one thread: the forces reshaping the world, Demographics, Attitudes and Technology, and what they demand of the leaders responding to them. He calls that response Curious, Bold and Human, a framework built from data-driven storytelling that turns rigorous research into ideas audiences remember, delivered with enough wit to keep a room engaged. Across his sessions, the word delegates reach for most is "eye-opening."<br><br>Beyond the stage, Riaz advises the President of Indonesia and his cabinet on national transformation. He founded One Degree Academy, a free school in London rated Outstanding by Ofsted twice and shortlisted in the top 10 of the World's Best School Prize for Overcoming Adversity, and now chairs AIM Academies Trust: 4 schools, 4,000 students. He donates all net speaking fees to charity. He was awarded an OBE by King Charles III for his services to education.</p>
+        <p id="bio-long">Riaz Shah OBE is a keynote speaker, adviser and educator who has spent more than 40 years where strategy meets reality. He was a Senior Partner at EY for 26 years, and today serves as Professor of Practice for Leadership and Innovation at Hult International Business School alongside his work as an independent consultant and speaker.<br><br>Riaz's work follows one thread: the forces reshaping the world, Demographics, Attitudes and Technology, and what they demand of the leaders responding to them. He calls that response Curious, Bold and Human, a framework built from data-driven storytelling that turns rigorous research into ideas audiences remember, delivered with enough wit to keep a room engaged. Across his sessions, the word delegates reach for most is "eye-opening."<br><br>Beyond the stage, Riaz advises the President of Indonesia and his cabinet on national transformation. He founded One Degree Academy, a free school in London rated Outstanding by Ofsted twice and shortlisted in the top 10 of the World's Best School Prize for Overcoming Adversity, and now chairs AIM Academies Trust: 4 schools, 4,000 students. He donates all net speaking fees to charity. He was awarded an OBE by King Charles III for his services to education.</p>
       </div>
     </div>
   </div>
@@ -301,7 +327,7 @@
         <input id="f-name" name="name" type="text" required>
       </div>
       <div class="field">
-        <label for="f-org">Organization</label>
+        <label for="f-org">Organisation</label>
         <input id="f-org" name="organization" type="text" required>
       </div>
       <div class="field">
@@ -320,8 +346,8 @@
         <label for="f-hp">Leave this field blank</label>
         <input id="f-hp" name="company_website" type="text" tabindex="-1" autocomplete="off">
       </div>
-      <button class="btn" type="submit">Send inquiry &rarr;</button>
-      <div class="form-note">Your details are used only to reply to this inquiry.</div>
+      <button class="btn" type="submit">Send enquiry &rarr;</button>
+      <div class="form-note">Your details are used only to reply to this enquiry.</div>
     </form>
   </div>
 </section>
@@ -332,7 +358,7 @@
     <div class="foot-top">
       <div class="foot-brand">
         <a class="brand" href="index.html#top">RIAZ&nbsp;SHAH<span class="post">OBE</span></a>
-        <p>Keynote speaker and advisor on global trends, innovation and leadership.</p>
+        <p>Keynote speaker and adviser on global trends, innovation and leadership.</p>
       </div>
       <div class="foot-links">
         <div class="foot-col">
