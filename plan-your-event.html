@@ -223,6 +223,11 @@
 }
 
 :root{--gold:#CFAE62;--gold-soft:#E2CB93}
+
+/* bigger hero photo (Dec 2026) */
+.phero-grid{grid-template-columns:1fr 1fr;gap:64px}
+.phero-portrait img{aspect-ratio:4/3.4;object-fit:cover;object-position:center 30%;filter:none}
+@media(max-width:900px){.phero-grid{grid-template-columns:1fr;gap:36px}.phero-portrait{max-width:none;margin-top:4px}}
 </style>
 </head>
 <body>
@@ -231,10 +236,10 @@
   <div class="wrap nav">
     <a class="brand" href="index.html#top">RIAZ&nbsp;SHAH<span class="post">OBE</span></a>
     <nav class="menu" id="menu">
-      <a href="index.html#about">About</a>
       <a href="index.html#clients">Clients</a>
-      <a href="index.html#services">Services</a>
+      <a href="index.html#about">About</a>
       <a href="index.html#keynote">Keynote</a>
+      <a href="index.html#services">Services</a>
             <a href="#enquire" class="btn">Book Riaz</a>
     </nav>
     <a href="#enquire" class="btn btn-mobile-cta">Book</a>

@@ -654,7 +654,7 @@
 @media (prefers-reduced-motion: reduce){.hero h1 .rot.glitch,.hero h1 .rot.glitch::before,.hero h1 .rot.glitch::after{animation:none}.hero h1 .rot.glitch::before,.hero h1 .rot.glitch::after{display:none}}
 
 /* ===== Beyond the stage (Dec 2026) ===== */
-.beyond{background:var(--bg-soft);padding:clamp(64px,8vw,110px) 0}
+.beyond{background:var(--bg);padding:clamp(64px,8vw,110px) 0}
 .beyond-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(36px,5vw,72px);align-items:center}
 .beyond-photo{margin:0}
 .beyond-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:3px}
@@ -685,6 +685,29 @@
   .ls img{height:calc(var(--h) * .9px)}
   .logo-strip{padding:22px 0}
 }
+
+/* ===== Phone length (Dec 2026): collapsible services, swipeable testimonials, compact logo wall ===== */
+.svc-more{display:none}
+@media(max-width:700px){
+  .svc{padding:26px 22px}
+  .svc h3{cursor:pointer;margin-bottom:0}
+  .svc p,.svc .meta{display:none}
+  .svc.open p,.svc.open .meta{display:block}
+  .svc.open .meta{display:flex}
+  .svc.open p{margin-top:14px}
+  .svc-more{display:inline-flex;align-items:center;gap:8px;margin-top:12px;background:none;border:0;padding:0;font:600 12.5px var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);cursor:pointer}
+  .svc-more::after{content:"+";font-size:16px;line-height:1}
+  .svc.open .svc-more::after{content:"\2212"}
+  .tst-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-left:-20px;margin-right:-20px;padding:2px 20px 14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .tst-grid::-webkit-scrollbar{display:none}
+  .tst-card{flex:0 0 84%;scroll-snap-align:center}
+  .tst-swipe{display:block;margin-top:6px;font:600 12px var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .logo-wall .lw:has(img[alt="Tesco"]),.logo-wall .lw:has(img[alt="Lufthansa"]),.logo-wall .lw:has(img[alt="Siemens"]),.logo-wall .lw:has(img[alt="EY"]),.logo-wall .lw:has(img[alt="Allianz"]),.logo-wall .lw:has(img[alt="YPO"]){display:none}
+  .logo-wall{display:grid;grid-template-columns:repeat(4,1fr);gap:20px 12px;--s:.6;justify-items:center}
+  .logo-wall .lw-break{display:none}
+}
+.tst-swipe{display:none}
+@media(max-width:700px){.tst-swipe{display:block}}
 </style>
 </head>
 <body>
@@ -693,11 +716,11 @@
   <div class="wrap nav">
     <a class="brand" href="#top">RIAZ&nbsp;SHAH<span class="post">OBE</span></a>
     <nav class="menu" id="menu">
-      <a href="#about">About</a>
-      <a href="#clients">Clients</a>
       <a href="#watch">Watch</a>
-      <a href="#services">Services</a>
+      <a href="#clients">Clients</a>
+      <a href="#about">About</a>
       <a href="#keynote">Keynote</a>
+      <a href="#services">Services</a>
       <a href="plan-your-event.html#enquire" class="btn">Book Riaz</a>
     </nav>
     <a href="plan-your-event.html#enquire" class="btn btn-mobile-cta">Book</a>
@@ -757,7 +780,7 @@
     </a>
     <div class="room-strip reveal" aria-label="Riaz on stage">
       <img src="photos/strip-miami.jpg" alt="Riaz Shah walking the stage in front of a packed conference audience" loading="lazy" width="1000" height="750">
-      <img src="photos/strip-oradea-theatre.jpg" alt="Riaz Shah on stage in a packed historic theater at IQ Digital Summit" loading="lazy" width="1000" height="750">
+      <img src="photos/strip-oradea-theatre.jpg" alt="Riaz Shah on stage in a packed historic theatre at IQ Digital Summit" loading="lazy" width="1000" height="750">
       <img src="photos/strip-istanbul.jpg" alt="Riaz Shah presenting world fertility data at a YPO Global Leadership Conference" loading="lazy" width="1000" height="750">
       <img src="photos/strip-bucharest.jpg" alt="Riaz Shah on stage at IQ Digital Summit Bucharest" loading="lazy" width="1000" height="750">
       <img src="photos/strip-french.jpg" alt="Riaz Shah delivering The World Is Changing, How About You in French" loading="lazy" width="1000" height="750">
@@ -950,6 +973,7 @@
         <div class="who"><b>K Zhu</b> Founder, Akaza.ai</div>
       </div>
     </div>
+    <span class="tst-swipe">Swipe for more &rarr;</span>
   </div>
 </section>
 
@@ -960,7 +984,7 @@
     <div class="beyond-text">
       <span class="eyebrow">One Degree Academy</span>
       <h2>Beyond the stage.</h2>
-      <p class="lead">Riaz founded One Degree Academy in Enfield to give children opportunities they might otherwise never have had. It&rsquo;s been rated Outstanding by Ofsted twice and was named a World&rsquo;s Best School finalist in 2025. Through AIM Academies Trust, his schools now serve 4,000 pupils across 4 schools.</p>
+      <p class="lead">Riaz founded One Degree Academy in Enfield to give children opportunities they might otherwise never have had. It&rsquo;s been rated Outstanding by Ofsted twice and was named a World&rsquo;s Best School finalist in 2025. He is now the Sponsor of AIM Academies Trust, which educates 4,000 pupils across four schools.</p>
       <p class="beyond-fees">All net speaking fees go to UK registered charities, including One Degree Academy.</p>
       <a class="hero-link beyond-link" href="https://www.onedegreeacademy.org" target="_blank" rel="noopener">Visit One Degree Academy &rarr;</a>
     </div>
@@ -979,23 +1003,23 @@
       <p class="lead" style="margin-top:18px">Every session is tailored to you, your industry and the location of your audience, and built around the data and case studies your people will recognise. Relevance is the whole point.</p>
     </div>
     <div class="photo-row reveal">
-      <figure><img src="photos/svc-keynote.jpg" alt="Riaz Shah delivering a keynote at IQ Digital Summit Bucharest" loading="lazy" width="900" height="675"><figcaption>Keynotes</figcaption></figure>
-      <figure><img src="photos/svc-workshop.jpg" alt="Riaz Shah working with a table of leaders during a workshop" loading="lazy" width="900" height="675"><figcaption>Workshops &amp; retreats</figcaption></figure>
-      <figure><img src="photos/svc-classroom.jpg" alt="Riaz Shah teaching a cohort of senior executives at Hult Ashridge" loading="lazy" width="900" height="675"><figcaption>Executive education</figcaption></figure>
+      <figure><img src="photos/svc-keynote.jpg" alt="Riaz Shah delivering a keynote at IQ Digital Summit Bucharest" loading="lazy" width="900" height="675"><figcaption>Keynotes &amp; workshops</figcaption></figure>
+      <figure><img src="photos/svc-workshop.jpg" alt="Riaz Shah working with a table of leaders during a workshop" loading="lazy" width="900" height="675"><figcaption>Boardroom retreats</figcaption></figure>
+      <figure><img src="photos/svc-classroom.jpg" alt="Riaz Shah teaching a cohort of senior executives at Hult Ashridge" loading="lazy" width="900" height="675"><figcaption>One-to-one coaching</figcaption></figure>
     </div>
     <div class="svc-grid reveal">
       <div class="svc">
-        <h3><span>01</span> Keynotes &amp; Workshops</h3>
+        <h3><span>01</span> Keynotes &amp; Workshops</h3><button class="svc-more" type="button" aria-expanded="false">Details</button>
         <p><i>The World Is Changing. How about you?</i> is the signature keynote, on the forces reshaping your world and how leaders respond. Tailored every time: recently <i>Leading Through Disruption</i> for BCR and <i>Change at Warp Speed</i> for IQ Digital Summit.</p>
         <div class="meta"><div>Duration<b>Keynotes 45 to 90 minutes<br>Workshops half a day</b></div><div>Format<b>Live, virtual or hybrid</b></div><div>Best for<b>Conferences, annual kickoffs, leadership summits</b></div></div>
       </div>
       <div class="svc">
-        <h3><span>02</span> Boardroom Retreats</h3>
+        <h3><span>02</span> Boardroom Retreats</h3><button class="svc-more" type="button" aria-expanded="false">Details</button>
         <p>Closed-door sessions for senior teams. Riaz brings the data and the provocations to challenge assumptions and sharpen strategy, then facilitates the conversation that follows so the thinking turns into decisions.</p>
         <div class="meta"><div>Duration<b>Typically half-day to 2 days</b></div><div>Format<b>Private, on or off-site</b></div><div>Best for<b>Executive offsites, board away-days, teams going through change</b></div></div>
       </div>
       <div class="svc">
-        <h3><span>03</span> One-to-One Coaching</h3>
+        <h3><span>03</span> One-to-One Coaching</h3><button class="svc-more" type="button" aria-expanded="false">Details</button>
         <p>Personalised coaching for the specific challenges of senior leadership, helping leaders build the curiosity, boldness and humanity to lead well through constant change and uncertainty.</p>
         <div class="meta"><div>Duration<b>Typically a custom programme</b></div><div>Format<b>One to one</b></div><div>Best for<b>CEOs and senior executives</b></div></div>
       </div>
@@ -1197,6 +1221,11 @@ document.querySelectorAll('.k60-flip').forEach(function(c){
     let i=0;rot.textContent=words[0];rot.dataset.t=words[0];rot.classList.add('glitch');
     const step=()=>{i++;if(i>=words.length)return;rot.textContent=words[i];rot.dataset.t=words[i];rot.classList.remove('glitch');void rot.offsetWidth;rot.classList.add('glitch');if(i<words.length-1)setTimeout(step,850);};
     setTimeout(step,900);})();
+
+  // phone: tap a service to expand its details
+  document.querySelectorAll('.svc').forEach(function(c){var b=c.querySelector('.svc-more');if(!b)return;
+    function t(){var o=c.classList.toggle('open');b.setAttribute('aria-expanded',o);}
+    b.addEventListener('click',t);c.querySelector('h3').addEventListener('click',function(){if(getComputedStyle(b).display!=='none')t();});});
 </script>
 </body>
 </html>
