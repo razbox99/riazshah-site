@@ -613,6 +613,12 @@
   .ls img{height:calc(var(--h) * .82px)}
   .logo-strip{padding:26px 0}
 }
+
+/* rotating headline word: white, upright; gold stays on the question */
+.hero h1 .rot{color:inherit;font-style:normal}
+.hero h1 .h1-a{white-space:nowrap}
+@media (min-width:901px) and (orientation:landscape){.hero h1{font-size:clamp(46px,4.9vw,74px)}}
+@media(max-width:900px),(orientation:portrait){.hero h1 .rot-w{display:block}}
 </style>
 </head>
 <body>
@@ -642,7 +648,7 @@
   <div class="wrap hero-inner">
     <div class="reveal in">
       <span class="eyebrow">Megatrends &middot; Innovation &middot; Leadership</span>
-      <h1><span class="h1-a">The world is changing.</span> <span class="h1-b">How about you?</span></h1>
+      <h1><span class="h1-a">The world is <span class="rot-w"><span class="rot" id="rot">changing</span>.</span></span> <span class="h1-b">How about you?</span></h1>
       <p class="lead"><span class="lead-long">Riaz Shah OBE helps leaders understand the forces reshaping their world and decide what to do about them.<span class="hero-cred">Former EY Senior Partner &middot; Hult Professor of Practice</span></span><span class="lead-short">Helping leaders act on what’s coming next. Hult Professor of Practice and former EY Senior Partner.</span></p>
       <div class="hero-cta">
         <a href="plan-your-event.html#enquire" class="btn">Check availability</a>
@@ -1105,6 +1111,13 @@ document.querySelectorAll('.k60-flip').forEach(function(c){
   c.addEventListener('click',t);
   c.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ if(e.target.closest('a'))return; e.preventDefault(); t(e);} });
 });
+
+  // headline word plays once, then lands on "changing"; skipped for reduced-motion users
+  (function(){const words=['accelerating','uncertain','disrupted','changing'];const rot=document.getElementById('rot');
+    if(!rot||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    let i=0;rot.textContent=words[0];
+    const step=()=>{i++;if(i>=words.length)return;rot.textContent=words[i];rot.classList.remove('glitch');void rot.offsetWidth;rot.classList.add('glitch');if(i<words.length-1)setTimeout(step,850);};
+    setTimeout(step,900);})();
 </script>
 </body>
 </html>
