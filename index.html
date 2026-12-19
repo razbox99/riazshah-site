@@ -662,6 +662,14 @@
 .beyond-fees{margin-top:22px;padding-left:16px;border-left:2px solid var(--gold);color:var(--paper);font-size:17px;line-height:1.55}
 .beyond-link{display:inline-block;margin-top:28px}
 @media(max-width:900px){.beyond-grid{grid-template-columns:1fr;gap:30px}}
+
+/* phone: opening section ends after the rating so the client logos show on the first screen */
+@media(max-width:900px),(orientation:portrait){
+  .hero{min-height:0;padding-bottom:0}
+  .hero .hero-inner{padding-bottom:28px}
+  .logo-strip{padding:22px 0}
+  .ls-row{gap:18px 14px}
+}
 </style>
 </head>
 <body>
