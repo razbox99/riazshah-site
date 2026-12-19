@@ -567,6 +567,24 @@
   .photo-row:not(.two) img{aspect-ratio:3/4}
   .photo-row:not(.two) figcaption{display:none}
 }
+
+:root{--gold:#CFAE62;--gold-soft:#E2CB93}
+
+/* ===== Light sections (Dec 2026): About and testimonials on warm off-white for rhythm and readability ===== */
+#about,#testimonials{
+  --paper:#111A2B;--muted:#4A5468;--line:rgba(17,26,43,.14);--bg:#F6F4EF;--bg-soft:#FFFFFF;--gold:#8C6A2A;--gold-soft:#A6823D;
+  background:#F6F4EF;color:var(--paper)}
+#about h2,#testimonials h2{color:var(--paper)}
+#about .fact .l{color:#3E4859}
+#about .about-school figcaption{color:#F3F0E8 !important}
+#about .btn-ghost{color:var(--paper);border-color:rgba(17,26,43,.3)}
+#about .btn-ghost:hover{background:rgba(17,26,43,.05);border-color:var(--gold)}
+#about .about-portrait img{filter:none}
+#testimonials .tst-feature,#testimonials .tst-card{background:#FFFFFF;border-color:rgba(17,26,43,.10);box-shadow:0 1px 2px rgba(17,26,43,.04),0 8px 24px rgba(17,26,43,.05)}
+#testimonials .tst-feature::before{opacity:.18}
+#testimonials .tst-card blockquote{color:#1E2738}
+#testimonials .who{color:#5A6476}
+#testimonials .photo-row img{border-color:transparent}
 </style>
 </head>
 <body>
