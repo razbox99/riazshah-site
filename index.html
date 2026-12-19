@@ -726,6 +726,10 @@
 /* quieter client strip: logos confirm, they don't compete with the headline */
 @media (min-width:901px) and (orientation:landscape){.ls img{height:calc(var(--h) * 1.0px)}.logo-strip{padding:26px 0}.logo-strip .ls-row{max-width:1180px}}
 .ls img{opacity:.72}
+
+/* accessible headline: one static heading for screen readers, animated copy hidden from them */
+.sr-only{position:absolute !important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0}
+@media (prefers-reduced-motion: reduce){.hero h1 .rot,.hero h1 .rot.glitch{animation:none !important;transform:none !important;opacity:1 !important}}
 </style>
 </head>
 <body>
@@ -755,7 +759,7 @@
   <div class="wrap hero-inner">
     <div class="reveal in">
       <span class="eyebrow">Megatrends &middot; Innovation &middot; Leadership</span>
-      <h1><span class="h1-a">The world is <span class="rot-w"><span class="rot" id="rot" data-t="changing">changing</span>.</span></span> <span class="h1-b">How about you?</span></h1>
+      <h1><span class="sr-only">The world is changing. How about you?</span><span class="h1-a" aria-hidden="true">The world is <span class="rot-w"><span class="rot" id="rot" data-t="changing">changing</span>.</span></span> <span class="h1-b" aria-hidden="true">How about you?</span></h1>
       <p class="lead"><span class="lead-long">Riaz Shah OBE helps leaders understand the forces reshaping their world and decide what to do about them.<span class="hero-cred">Hult Professor of Practice &middot; Former EY Senior Partner</span></span><span class="lead-short">Helping leaders act on what’s coming next. Hult Professor of Practice and former EY Senior Partner.</span></p>
       <div class="hero-cta">
         <a href="plan-your-event.html#enquire" class="btn">Check availability</a>
