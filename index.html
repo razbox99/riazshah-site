@@ -743,6 +743,34 @@
 .cbh-title span{color:var(--paper)}
 .cbh-sub{margin-top:16px;color:var(--muted);font-size:clamp(16px,1.4vw,19px);line-height:1.55}
 .cbh-def{color:#C9D1DC;font-size:15px;line-height:1.5;margin:8px 0 14px;font-family:var(--body)}
+
+/* CBH band v2: left-aligned, sits below the section headline in size, one colour, questions line up */
+.cbh-band{text-align:left;margin:4px 0 32px;max-width:none}
+.cbh-band .k60-label{margin-bottom:12px}
+.cbh-title{font-size:clamp(32px,3.6vw,44px);line-height:1.1;letter-spacing:-.01em;color:var(--paper)}
+.cbh-title span{color:var(--gold)}
+.cbh-sub{margin-top:10px;max-width:60ch;font-size:clamp(16px,1.3vw,18px)}
+.cbh-def{font-size:15.5px;line-height:1.5;margin:6px 0 16px;color:#AFB9CB}
+@media(min-width:901px){.k60-flip .cbh-def{min-height:4.8em;flex-shrink:0}}
+.k60-flip > *{flex-shrink:0}
+.k60-flip .cbh-def,.k60-flip .k60-q{flex-grow:0}
+
+/* client strip v3: logos 20% smaller and 10% fainter; strip height unchanged (more breathing space) */
+.ls img{opacity:.65}
+@media (min-width:901px) and (orientation:landscape){.ls img{height:calc(var(--h) * .8px)}.logo-strip{padding:30.8px 0}}
+@media(max-width:900px),(orientation:portrait){.ls img{height:calc(var(--h) * .72px)}.logo-strip{padding:28.65px 0}}
+
+/* one solid gold button on the first screen: menu "Book Riaz" is an outline until the hero button scrolls away */
+@media(min-width:901px){
+  #hdr .menu .btn{transition:background .3s,color .3s,border-color .3s}
+  #hdr:not(.past-hero) .menu .btn{background:transparent;color:var(--gold);border:1px solid var(--gold);box-shadow:none}
+  #hdr:not(.past-hero) .menu .btn:hover{background:rgba(207,174,98,.12);color:var(--gold-soft)}
+}
+
+/* hero photo: shift so the gesturing hand shows more and the back less; narrower edge fade */
+@media (min-width:901px) and (orientation:landscape){
+  .hero .poster{right:-3.5vw;background-position:38% 18%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 20%);mask-image:linear-gradient(90deg,transparent 0,#000 20%)}
+}
 </style>
 </head>
 <body>
@@ -965,7 +993,7 @@
     <div class="k60-row reveal">
       <div class="cbh-band">
         <div class="k60-label">The response</div>
-        <h3 class="cbh-title">Curious. <span>Bold.</span> Human.</h3>
+        <h3 class="cbh-title">Curious<span>.</span> Bold<span>.</span> Human<span>.</span></h3>
         <p class="cbh-sub">Three qualities that separate the leaders who shape change from the ones it happens to.</p>
       </div>
       <div class="k60-grid">
