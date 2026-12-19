@@ -619,6 +619,39 @@
 .hero h1 .h1-a{white-space:nowrap}
 @media (min-width:901px) and (orientation:landscape){.hero h1{font-size:clamp(46px,4.9vw,74px)}}
 @media(max-width:900px),(orientation:portrait){.hero h1 .rot-w{display:block}}
+
+/* jagged glitch on the headline word: sliced, offset ghost copies in gold and blue */
+.hero h1 .rot{position:relative}
+.hero h1 .rot.glitch{animation:wordJag .62s steps(1,end) both}
+.hero h1 .rot.glitch::before,.hero h1 .rot.glitch::after{content:attr(data-t);position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}
+.hero h1 .rot.glitch::before{color:var(--gold);animation:sliceA .62s steps(1,end) both}
+.hero h1 .rot.glitch::after{color:#5FA8FF;animation:sliceB .62s steps(1,end) both}
+@keyframes wordJag{
+  0%{opacity:0;transform:translateX(10px) skewX(-14deg)}
+  10%{opacity:1;transform:translateX(-8px) skewX(10deg)}
+  22%{transform:translateX(6px) skewX(-6deg)}
+  34%{opacity:.6;transform:translateX(-5px)}
+  46%{opacity:1;transform:translateX(3px) skewX(4deg)}
+  60%{transform:translateX(-2px)}
+  74%{transform:translateX(1px)}
+  100%{opacity:1;transform:none}}
+@keyframes sliceA{
+  0%{clip-path:inset(8% 0 62% 0);transform:translate(-9px,-2px);opacity:.95}
+  14%{clip-path:inset(58% 0 12% 0);transform:translate(8px,1px)}
+  28%{clip-path:inset(30% 0 44% 0);transform:translate(-6px,0)}
+  42%{clip-path:inset(70% 0 4% 0);transform:translate(5px,-1px)}
+  56%{clip-path:inset(18% 0 66% 0);transform:translate(-3px,0)}
+  70%{clip-path:inset(46% 0 30% 0);transform:translate(2px,0);opacity:.6}
+  84%,100%{clip-path:inset(100% 0 0 0);opacity:0}}
+@keyframes sliceB{
+  0%{clip-path:inset(52% 0 20% 0);transform:translate(9px,2px);opacity:.9}
+  14%{clip-path:inset(12% 0 60% 0);transform:translate(-8px,-1px)}
+  28%{clip-path:inset(64% 0 10% 0);transform:translate(6px,1px)}
+  42%{clip-path:inset(24% 0 52% 0);transform:translate(-5px,0)}
+  56%{clip-path:inset(76% 0 2% 0);transform:translate(4px,0)}
+  70%{clip-path:inset(36% 0 40% 0);transform:translate(-2px,0);opacity:.5}
+  84%,100%{clip-path:inset(100% 0 0 0);opacity:0}}
+@media (prefers-reduced-motion: reduce){.hero h1 .rot.glitch,.hero h1 .rot.glitch::before,.hero h1 .rot.glitch::after{animation:none}.hero h1 .rot.glitch::before,.hero h1 .rot.glitch::after{display:none}}
 </style>
 </head>
 <body>
@@ -648,7 +681,7 @@
   <div class="wrap hero-inner">
     <div class="reveal in">
       <span class="eyebrow">Megatrends &middot; Innovation &middot; Leadership</span>
-      <h1><span class="h1-a">The world is <span class="rot-w"><span class="rot" id="rot">changing</span>.</span></span> <span class="h1-b">How about you?</span></h1>
+      <h1><span class="h1-a">The world is <span class="rot-w"><span class="rot" id="rot" data-t="changing">changing</span>.</span></span> <span class="h1-b">How about you?</span></h1>
       <p class="lead"><span class="lead-long">Riaz Shah OBE helps leaders understand the forces reshaping their world and decide what to do about them.<span class="hero-cred">Former EY Senior Partner &middot; Hult Professor of Practice</span></span><span class="lead-short">Helping leaders act on what’s coming next. Hult Professor of Practice and former EY Senior Partner.</span></p>
       <div class="hero-cta">
         <a href="plan-your-event.html#enquire" class="btn">Check availability</a>
@@ -1115,8 +1148,8 @@ document.querySelectorAll('.k60-flip').forEach(function(c){
   // headline word plays once, then lands on "changing"; skipped for reduced-motion users
   (function(){const words=['accelerating','uncertain','disrupted','changing'];const rot=document.getElementById('rot');
     if(!rot||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-    let i=0;rot.textContent=words[0];
-    const step=()=>{i++;if(i>=words.length)return;rot.textContent=words[i];rot.classList.remove('glitch');void rot.offsetWidth;rot.classList.add('glitch');if(i<words.length-1)setTimeout(step,850);};
+    let i=0;rot.textContent=words[0];rot.dataset.t=words[0];rot.classList.add('glitch');
+    const step=()=>{i++;if(i>=words.length)return;rot.textContent=words[i];rot.dataset.t=words[i];rot.classList.remove('glitch');void rot.offsetWidth;rot.classList.add('glitch');if(i<words.length-1)setTimeout(step,850);};
     setTimeout(step,900);})();
 </script>
 </body>
