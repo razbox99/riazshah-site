@@ -722,6 +722,10 @@
 .k60-flip{display:flex;flex-direction:column}
 .k60-flip .k60-tap{margin-top:auto;padding-top:18px}
 .k60-flip.open .k60-ans{margin-top:0}
+
+/* quieter client strip: logos confirm, they don't compete with the headline */
+@media (min-width:901px) and (orientation:landscape){.ls img{height:calc(var(--h) * 1.0px)}.logo-strip{padding:26px 0}.logo-strip .ls-row{max-width:1180px}}
+.ls img{opacity:.72}
 </style>
 </head>
 <body>
